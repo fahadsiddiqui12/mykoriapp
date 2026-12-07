@@ -6,7 +6,7 @@ import CustomPageHeader from '@/components/layout/CustomPageHeader';
 export default function TarotLayout() {
     return (
         <ImageBackground
-            source={require('@/assets/images/main_bg_img.png')}
+            source={require('@/assets/images/tarot_card_bg_img_two.png')}
             style={styles.background}
             resizeMode="cover"
         >
