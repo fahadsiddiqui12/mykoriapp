@@ -82,7 +82,7 @@ export default function DashbaoardDifferentOptions ()
                 </Pressable>
 
                 {/* OP 6 */}
-                <Pressable style={styles.opTextImageBox}>
+                <Pressable style={styles.opTextImageBox} onPress={() => router.navigate('/tarot')}>
                     <View style={styles.diffOpImageBox}>
                         <CurveIconOne width={25} height={25} color="#F1CA93" style={styles.curveIconOne}/>
                             <IconSix width={40} height={40} color="#F1CA93" style={styles.opMainIcon}/>
