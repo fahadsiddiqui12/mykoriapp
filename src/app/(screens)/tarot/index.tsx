@@ -1,4 +1,5 @@
-import { Image, StyleSheet, View } from 'react-native';
+import { router } from 'expo-router';
+import { Image, Pressable, StyleSheet, View } from 'react-native';
 
 export default function DailyTarot() {
     return (
@@ -11,12 +12,18 @@ export default function DailyTarot() {
                     style={styles.standImage}
                 />
                 {/* Card ka dabba */}
-                <View style={styles.cardBox}>
+                <Pressable 
+                    style={styles.cardBox}
+                    onPress={() => router.navigate({
+                            pathname: '/tarot/card/[id]',
+                            params: { id: '1' },
+                    })}
+                    >
                     <Image
                         source={require('@/assets/images/tarot_card_img.png')}
                         style={styles.cardImage}
                     />
-                </View>
+                </Pressable>
             </View>
 
         </View>
